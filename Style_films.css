@@ -1,0 +1,92 @@
+.popup_row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+.popup_column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  padding-left: 3vh;
+}
+.popup_box {
+  background: #1a222d;
+  color: #ffffff;
+  width: 70%;
+  min-height: 40vh;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border-radius: 0.7rem;
+  border-top: 0.5rem solid #F4A261;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(0.5rem);
+}
+.invis {
+    display: none;
+}
+#p_img {
+    max-width: 50vh;
+    height: auto;
+    border: 0.2rem solid #F4A261;
+    margin-left: 2%;
+    width: 100%;
+}
+.filmid_kaart {
+    display: flex;
+    flex-direction: column;
+    width: 12.5rem;
+    background-color: #0B0C10;
+    border-radius: 0.6rem;
+    overflow: hidden;
+}
+.film_poster {
+    background-color: #1F2833;
+    border-bottom: 0.18rem solid #F4A261;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 15rem;
+    color: #F5F5F5;
+    font-family: "DM Sans", sans-serif;
+}
+img.film_poster {
+    width: 100%;
+    object-fit: cover;
+}
+.film_intro {
+    padding: 0.75rem;
+    
+}
+.filmi_pealkiri {
+    color: #F4A261;
+    font-family: "DM Serif Display", serif;
+    font-size: 1.125rem;
+    margin: 0 0 0.5rem 0;
+}
+.filmi_kirjeldus {
+    font-size: 0.875rem;
+    margin: 0;
+}
+.film_info {
+    font-size: 0.8125rem;
+    margin: 0.8125rem 0 0.5rem 0;
+}
+.film_image {
+    width: 20rem;
+    max-width: 100%;
+    height: auto;
+    margin-top: 2rem;
+}
