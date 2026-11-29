@@ -1,5 +1,5 @@
-const movie_id = {
-  fightclub: {
+const movie_id = {              //Tehtud Mairoldi poolt AI abiga.
+  fightclub: {  // Filmi nimi, koos filmi omadustega.
     title: "Fight Club",
     year: "1999",
     genre:"Psühholoogiline",
@@ -23,7 +23,7 @@ const movie_id = {
   },
   wallflower: {
     title: "The Perks of Being a Wallflower",
-    year: "2008",
+    year: "2012",
     genre:"Draama",
     short: "Charlie tunneb end koolis tõrjutuna, kuniks leiab ta sõbrad, kes aitavad tal oma kestast välja tulla",
     description: "Naljakas ja liigutav suureks kasvamise lugu, mis põhineb Stephen Chbosky armastatud menukil – The Perks of Being a Wallflower („Müürililleks olemise iseärasused“) on kaasaegne klassika, mis jäädvustab täiskasvanuks saamise peadpööritavad tipphetked ja rusuvad madalseisud. Peaosades Logan Lerman, Emma Watson ja Ezra Miller – The Perks of Being a Wallflower on haarav lugu armastusest, kaotusest, hirmust ja lootusest ning unustamatutest sõpradest, kes aitavad meil elus edasi liikuda. Režissöör: Stephen Chbosky, stsenarist: Stephen Chbosky, produtsendid: Lianne Halfon, Russell Smith ja John Malkovich.",
@@ -125,7 +125,7 @@ const movie_id = {
     year: "2026",
     genre: "Õudus",
     short: "Lootusetu romantik Bear (Michael Johnston) on olnud pikemat aega armunud oma kaunisse kolleegi Nikkisse (Inde Navarrette), kuid tema tunded on jäänud vastuseta, sest ta pole julgenud neid kunagi välja näidata. ",
-    description: "Lootusetu romantik Bear (Michael Johnston) on olnud pikemat aega armunud oma kaunisse kolleegi Nikkisse (Inde Navarrette), kuid tema tunded on jäänud vastuseta, sest ta pole julenud neid kunagi välja näidata. Ühel päeval leiab ta esoteerikapoest kummalise nipsasja – soovioksakese. Kui selle pooleks murrad, saab su südamesoov tõeks. Bear soovib, et Nikki armastaks teda rohkem kui kedagi teist maailmas. Ja ennäe imet, tüdruk armubki temasse, jäägitult. Paraku tuleb kiiresti arusaamine, et see pole armumine, vaid pigem sundmõte, kinnisidee või lausa needus. Vaata ette, keda sa soovid... Kinnisideesse naisest, kes tundub olevat tema jaoks loodud, kuid püüdlus vastastikuse armastuse järel võtab kiiresti häiriva ja õudse pöörde. See, mis algab näiliselt romantilise ihalusena, muutub ohtlikuks ja üleloomulikuks painajaks, kus piir soovi ja hirmu vahel kaob.",
+    description: "Lootusetu romantik Bear (Michael Johnston) on olnud pikemat aega armunud oma kaunisse kolleegi Nikkisse (Inde Navarrette), kuid tema tunded on jäänud vastuseta, sest ta pole julenud neid kunagi välja näidata. Ühel päeval leiab ta esoteerikapoest kummalise nipsasja – soovioksakese. Kui selle pooleks murrad, saab su südamesoov tõeks. Bear soovib, et Nikki armastaks teda rohkem kui kedagi teist maailmas. Ja ennäe imet, tüdruk armubki temasse, jäägitult. Paraku tuleb kiiresti arusaamine, et see pole armumine, vaid pigem sundmõte, kinnisidee või lausa needus. Kinnisideesse naisest, kes tundub olevat tema jaoks loodud, kuid püüdlus vastastikuse armastuse järel võtab kiiresti häiriva ja õudse pöörde. See, mis algab näiliselt romantilise ihalusena, muutub ohtlikuks ja üleloomulikuks painajaks, kus piir soovi ja hirmu vahel kaob.",
     rating: "7.8 / 10",
     opinion: "Mairold: „Ainulaadne õudusfilm, vähesed filmid oskavad tekitada sellist ebamugavust vaadates kui see film suudab. “",
     img: "obsession.jpg",
@@ -243,7 +243,7 @@ jennifers_body: {
 },
 
 };
-
+// Seob HTML elemendid, JS muutujatega.
 const grid = document.querySelector(".filmid_grid");
 const popup = document.getElementById("popup");
 const title = document.getElementById("p_title");
@@ -252,13 +252,13 @@ const description = document.getElementById("p_description");
 const arvamus = document.getElementById("p_arvamus");
 const image = document.getElementById("p_img");
 const parimad_grid = document.querySelector(".parimad_grid");
-function closepopup(){
+function closepopup(){ //Funktsioon, et popup nähtamatuks teha
   if (popup) {
     popup.classList.add("invis");
   }
 }
 
-function Moviekaart(id, movie) {
+function Moviekaart(id, movie) { // Teeb filmi kaarti.
   const numericRating = movie.rating.split("/")[0].trim();
 
   const card = document.createElement("div");
@@ -272,9 +272,9 @@ function Moviekaart(id, movie) {
       <p class="film_info">${movie.year} - ${movie.genre} - ${numericRating}</p>
       <p class="filmi_kirjeldus">${movie.short}</p>
     </div>
-    `;
+    `; // Määrab kaardi HTML.
 
-  card.addEventListener("click", () => {
+  card.addEventListener("click", () => { // Paneb popupile õiged andmed ja teeb nähtavaks, kui kaardile peale klõpsata.
     title.textContent = movie.title;
     description.textContent = movie.description;
     rating.textContent = movie.rating;
@@ -286,7 +286,7 @@ function Moviekaart(id, movie) {
     return card;
 }
 
-Object.entries(movie_id).forEach(([id, movie]) => {
+Object.entries(movie_id).forEach(([id, movie]) => { // Paneb kõik filmi kaardid kokku ja teeb sama ka parimate filmidega.
   if (grid) {
     grid.appendChild(Moviekaart(id, movie));
   }
@@ -296,14 +296,14 @@ Object.entries(movie_id).forEach(([id, movie]) => {
 });
 
 if (popup) {
-  popup.addEventListener("click", (event) => {
+  popup.addEventListener("click", (event) => { // Paneb popupi kinni, kui klõpsatakse popupist eemale.
     if (event.target === popup) {
       closepopup();
     }
   });
 }
 if (popup) {
-  document.addEventListener("keydown", (event) => {
+  document.addEventListener("keydown", (event) => { // Paneb popupi kinni, kui vajutatakse ESC klahvi.
     if (event.key == "Escape") {
       closepopup();
     }
