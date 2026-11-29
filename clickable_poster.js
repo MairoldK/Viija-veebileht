@@ -268,7 +268,7 @@ function Moviekaart(id, movie) { // Teeb filmi kaarti.
   card.innerHTML = `
     <img class="film_poster" src="posters/${movie.img}" alt="${movie.title} poster">
     <div class="film_intro">
-      <h2 class="filmi_pealkiri">${movie.title}</h2>
+      <h3 class="filmi_pealkiri">${movie.title}</h3>
       <p class="film_info">${movie.year} - ${movie.genre} - ${numericRating}</p>
       <p class="filmi_kirjeldus">${movie.short}</p>
     </div>

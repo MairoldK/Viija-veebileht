@@ -58,12 +58,12 @@ p {
     padding: 3rem;
 }
 h2 {
-    color: #F5F5F5;
+    color: #F4A261;
     font-family: "DM Sans", sans-serif;
     font-size: clamp(1rem, 2vw, 1.5rem);
 }
 h3 {
-    color: #F4A261;
+    color: #F5F5F5;
     font-family: "DM Sans", sans-serif;
     font-size: clamp(1rem, 2vw, 1.5rem);
 }
