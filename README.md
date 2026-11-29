@@ -5,6 +5,6 @@ Tiimiliikmed: Mairold Kurg, Sheril Chrislyn Saar
 Tööjaotus: [Rühmatöö plaan.pdf](<Rühmatöö plaan.pdf>)  
 
 ## Muudatused  
-1. Rühmatöö plaanis on toimunud olulised muudatused. Uus rühmatöö plaan on githubis olemas [Rühmatöö plaan.pdf](<Rühmatöö plaan.pdf>). Käitumisnormid ise ei ole muutunud ja need on meile jätkuvalt olulised.  
+1. Rühmatöö plaanis on toimunud olulised muudatused. Uus rühmatöö plaan on Githubis olemas [Rühmatöö plaan.pdf](<Rühmatöö plaan.pdf>). Käitumisnormid ise ei ole muutunud ja need on meile jätkuvalt olulised.  
 
-2. Rühmatöö plaan on jäänud enamasti samasuguseks. Ainukene muudatus on see, et igal filmil ei ole oma alamlehte, vaid posteri peale klõpsates avaneb hüpikaken, mis annab filmi kohta infot.  
+2. Rühmatöö plaan on jäänud enamasti samasuguseks. Ainuke muudatus on see, et igal filmil ei ole oma alamlehte, vaid posteri peale klõpsates avaneb hüpikaken, mis annab filmi kohta infot.  
