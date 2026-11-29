@@ -194,7 +194,7 @@ white_chicks: {
     description: "FBI agendid Kevin ja Marcus peavad kaitsma kahte jõukat õde. Kui nende ülesanne ei lähe plaanipäraselt, otsustavad nad ise õdesid kehastada. See viib nad järjest absurdsematesse ja naljakamatesse olukordadesse.",
     rating: "5.8 / 10",
     opinion: "Sheril: „Üks neist komöödiatest, mida võib mitu korda vaadata ja ikka samade kohtade peal naerda.”",
-    img: "white_chicks.jpg",
+    img: "white_chicks.JPG",
     parimad: 0,
 },
 central_intelligence: {
